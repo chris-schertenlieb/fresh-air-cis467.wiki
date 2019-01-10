@@ -1,1 +1,8 @@
-Welcome to the fresh-air-cis467 wiki!
+### 1/5/19 (0.5 hours)
+Shared schedule/github account with slack group. Created github repository and requested github accounts from teammates. 
+
+### 1/9/19 (0.25 hours)
+Sent first email to client.
+
+### 1/10/19 (1.5 hours)
+Met with the team during class time to talk about our availabilities, when we would be able to meet with the client. We also talked about possibilities for the project and our technical strengths. 
