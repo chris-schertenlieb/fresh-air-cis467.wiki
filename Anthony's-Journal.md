@@ -8,4 +8,4 @@ Met with group and discussed, recorded, and compared technical skills. Discussed
 ### 1/10/2019 (0.5 hours)
 Started my development journal.
 
-# Total: 2.5
+# Total: 2.5 hours
