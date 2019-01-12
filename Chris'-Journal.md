@@ -5,4 +5,7 @@ Shared schedule/github account with slack group. Created github repository and r
 Sent first email to client.
 
 ### 1/10/19 (1.5 hours)
-Met with the team during class time to talk about our availabilities, when we would be able to meet with the client. We also talked about possibilities for the project and our technical strengths. 
+Met with the team during class time to talk about our availabilities, when we would be able to meet with the client. We also talked about possibilities for the project and our technical strengths.
+
+### 1/12/19 (0.5 hours) 
+Created prospectus outline and filled in some general information for my parts. Sent to group. 
