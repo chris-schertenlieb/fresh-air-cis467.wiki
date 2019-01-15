@@ -13,7 +13,8 @@ Filled out the summary of technical strengths for myself and began filling out t
 1/14/19 (1.5 hours)
 Meet with the Seamless IoT group at start garden to get a better understanding of the project and some ideas on what to develop. 
 
-1/15/19 (1 hour)
+1/15/19 (1.5 hours)
 Update journal, finish the growth section of the prospectus and worked on the GitHub assignments. 
+This certifies that I have completed the assigned git reading/exercises.
 
-Total: 6 hours 
+Total: 6.5 hours 
