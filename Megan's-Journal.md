@@ -15,6 +15,5 @@ Meet with the Seamless IoT group at start garden to get a better understanding o
 
 1/15/19 (1 hour)
 Update journal, finish the growth section of the prospectus and worked on the GitHub assignments. 
-This certifies that I have completed the assigned GitHub reading/exercises.
 
 Total: 6 hours 
