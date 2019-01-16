@@ -34,10 +34,17 @@
 
 # Relevant Ethical Principles
 **1.01.** Accept full responsibility for their own work
+
 **2.01.** Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+
 **3.01.** Strive for high quality, acceptable cost and a reasonable schedule, ensuring significant tradeoffs are clear to and accepted by the employer and the client, and are available for consideration by the user and the public.
+
 **5.12.** Not punish anyone for expressing ethical concerns about a project.
+
 **6.08.** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+
 **7.02.** Assist colleagues in professional development.
+
 **7.03.** Credit fully the work of others and refrain from taking undue credit.
+
 **8.01.** Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
