@@ -1,1 +1,14 @@
-doot
+### 01/08/2019 (0.5 hours)
+Created a Google Sheet to determine the availability of all team members and figure out meeting times that work for everyone. 
+
+### 01/10/2019 (1.5 hours)
+Met with the team during class time to discuss several aspects of the project, such as individual strengths, availability, and initial ideas and thoughts about the project.
+
+### 01/11/2019 (1 hours)
+Worked on the prospectus, filling in the summary of my technical skills and anticipated areas of growth. Downloaded Zenhub Chrome extension.
+
+### 01/14/2019 (1.5 hours)
+Met with Seamless in their office in downtown Grand Rapids. Talked about our initial thoughts on the project, expectations, and possibilities.
+
+### 01/15/2019 (0.2 hours)
+This certifies that I have completed the assigned git reading/exercises.
