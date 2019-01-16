@@ -13,5 +13,5 @@ Met with Seamless in their office in downtown Grand Rapids. Talked about our ini
 ### 01/15/2019 (0.2 hours)
 This certifies that I have completed the assigned git reading/exercises.
 
-### 01/15/2019 (0.2 hours) 
-Created a page for the prospectus, then added and formatted the content from the Google Doc created by Chris. 
+### 01/15/2019 (0.5 hours) 
+Created a page for the prospectus, then added and formatted the content from the Google Doc created by Chris. Created a custom side-menu for better organization on the wiki.
