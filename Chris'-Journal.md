@@ -9,3 +9,6 @@ Met with the team during class time to talk about our availabilities, when we wo
 
 ### 1/12/19 (0.75 hours) 
 Created prospectus outline and filled in some general information for my parts - sent to group. Also sent out zenhub invites to the team. 
+
+### 1/14/19 (1 hour)
+Met with capstone corporate sponsor to better understand the requirements / goal of the project.
