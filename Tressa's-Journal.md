@@ -1,1 +1,7 @@
-doot
+### 1/14/19 (1 hour)
+Met with the client to get an overview of the project, the details of their data, and the expectations for what type of application(s) we should focus on.
+
+### 1/17/19 (2 hours)
+Started my journal. Met with the group to finish the prospectus and discuss the early ideas for the project.
+
+# Total: 3 hours
