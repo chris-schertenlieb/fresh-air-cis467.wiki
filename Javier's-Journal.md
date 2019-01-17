@@ -10,8 +10,11 @@ Worked on the prospectus, filling in the summary of my technical skills and anti
 ### 01/14/2019 (1.5 hours)
 Met with Seamless in their office in downtown Grand Rapids. Talked about our initial thoughts on the project, expectations, and possibilities.
 
-### 01/15/2019 (0.2 hours)
+### 01/15/2019 (2 hours)
 This certifies that I have completed the assigned git reading/exercises.
 
 ### 01/15/2019 (0.5 hours) 
 Created a page for the prospectus, then added and formatted the content from the Google Doc created by Chris. Created a custom side-menu for better organization on the wiki.
+
+### 01/17/2019 (1 hours)
+Did some research on Air Quality standards, measurements, etc. Sent some of the content to the group through slack.
