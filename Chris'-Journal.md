@@ -12,3 +12,6 @@ Created prospectus outline and filled in some general information for my parts -
 
 ### 1/14/19 (1 hour)
 Met with capstone corporate sponsor to better understand the requirements / goal of the project.
+
+### 1/17/19 (3.5 hours)
+Met with team to finish prospectus and discuss plans. Also completed the github tutorial. This certifies that I have completed the assigned git reading/exercises.
