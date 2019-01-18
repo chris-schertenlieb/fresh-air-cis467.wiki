@@ -14,7 +14,10 @@ Met with Seamless in their office in downtown Grand Rapids. Talked about our ini
 This certifies that I have completed the assigned git reading/exercises.
 
 ### 01/15/2019 (0.5 hours) 
-Created a page for the prospectus, then added and formatted the content from the Google Doc created by Chris. Created a custom side-menu for better organization on the wiki.
+Created a page for the prospectus, then added and formatted the content from the Google Doc created by Chris. Created a custom side-menu for better organization on the wiki. Reserved a room in the library for the meeting on 01/17.
 
 ### 01/17/2019 (1 hours)
 Did some research on Air Quality standards, measurements, etc. Sent some of the content to the group through slack.
+
+### 01/17/2019 (2 hours)
+Met with the group to finish the prospectus. 
