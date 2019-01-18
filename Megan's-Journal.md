@@ -17,4 +17,7 @@ Meet with the Seamless IoT group at start garden to get a better understanding o
 Update journal, finish the growth section of the prospectus and worked on the GitHub assignments. 
 This certifies that I have completed the assigned git reading/exercises.
 
-Total: 6.5 hours 
+1/16/19 (2 hours)
+Met with the group to outline the project, finished the prospectus and scheduled prospectus meeting with the professor. 
+
+Total: 8.5 hours 
