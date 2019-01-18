@@ -9,7 +9,7 @@
 
 **Javier R**: Javier is a senior in the Computer Science program at Grand Valley. His main area of interest is Cyber Security, having taken a class on this topic last semester. He’s currently working on an internship placement at Evoqua Water Technologies in Holland, MI, in which he is learning many skills within this field. His responsibilities in this internship include system monitoring, intrusion detection, and phishing reporting, as well as some python development for automating different processes, such as socket scans and vulnerability scans. Although Javier has been exposed to Web Application Development along with online database interaction, he doesn’t have much practical experience in it. He’s proficient in Java, C, C++, Python, SQL, and has a broad knowledge of web and network infrastructure. He knows some PHP, HTML, and JavaScript too, although not in depth.
 
-**Tressa G**: Tressa is a senior at Grand Valley and is wrapping up her last semester in Computer Science. She is currently working on an internship at Herman Miller, and through this company she has done engineering work, database management, and web development. Currently her work revolves around new program integration and database management. She is proficient in Java, C, C++, Python, PHP, HTML, and SQL, and she has experience working with some hardware as well. She is excited to broaden her field of work and is ready to try her hand at any available field.
+**Tressa G**: Tressa is a senior at Grand Valley and is wrapping up her last semester in Computer Science. She is currently working on an internship at Herman Miller, and through this company she has done engineering work, database management, and web development. Currently, her work revolves around new program integration and database management. She is proficient in Java, C, C++, Python, PHP, HTML, and SQL, and she has experience working with some hardware as well. She is excited to broaden her field of work and is ready to try her hand at any available field.
 
 
 
@@ -19,18 +19,34 @@
 
 **Megan T**: Despite my previous professional development experience I believe each section of my expertise could always continue to grow. I have no previous experience with any of the Amazon Web Services so that will be new exposure for me. Learning more about the air quality in Grand Rapids will also give me insight on things such as data collection, noise reduction, and what are effective ways to collect this air quality data. 
 
-**Javier M**: Although I have some knowledge of web application programming and I’ve worked with API’s previously, I don’t have eixtensive practical experience in it, which I think this project will help me develop. I have never worked with Amazon’s Web Services before, so that is something that I will have to come familiar with over the course of the project. Lastly, I would like to apply my skills in Cyber Security to test the application from a security standpoint, and try to identify any potential vulnerabilities in the implementation of the application.
+**Javier M**: Although I have some knowledge of web application programming and I’ve worked with API’s previously, I don’t have extensive practical experience in it, which I think this project will help me develop. I have never worked with Amazon’s Web Services before, so that is something that I will have to come familiar with over the course of the project. Lastly, I would like to apply my skills in Cyber Security to test the application from a security standpoint and try to identify any potential vulnerabilities in the implementation of the application.
 
-**Tressa G**: I have some working experience in web application and a good amount of experience in databases, but I have not worked with Amazon’s Web Services before. I look forward to using the dynamoDB that has the sensor data, as that is also unfamiliar to me. 
+**Tressa G**: I have some working experience in web application and a good amount of experience in databases, but I have not worked with Amazon’s Web Services before. I look forward to using the dynamoDB that has the sensor data, as that is also unfamiliar to me. I also would like to expand my knowledge of data management to new and applicable fields, and I am quite passionate about creating technology that is people-oriented.
 
 
 # Project Description
 
 ## Background
+As we become increasingly more aware of how manufacturing and pollution has an effect on the planet, it brings attention to how it affects each of us on a biological level. Between the high pollution levels that generally come with being a large metropolitan area and Grand Rapids location in the path of the jet stream coming from major midwestern and industrial cities, our city is particularly susceptible to poor air quality. The goal of our application is to provide the citizens with information on air quality, such as poor quality days and areas to be wary of, and hazards they can keep watch for. Our web app will be specifically targeted for citizens that will be most greatly affected by poor air quality, such as people that suffer from respiratory conditions like COPD and asthma.
 
 ## Description of Intended Features/Backlog
+1. Text alerts/push notifications for poor air quality days
+2. Responsive web app
+3. Educational section/fancy guides on how poor air quality affects everyone 
+4. Spanish translation of the web app/dashboard 
+5. Dashboard display for clinics 
+6. Management and analyzation of sensor collected air quality data
+7. Air quality maps of the city
+8. CSV data downloads for citizen scientists
+9. Data visualization	
 
 ## Anticipated Platform/Tooling
+* Bootstrap/CSS for front-end design
+* Angular for web application code
+* Python (possibly plotly) for data visualization or additional front end computation
+* AWS DynamoDB for database
+* As yet undecided software for dashboard displays (Looking into what is used at hospitals/medical clinics/community centers)
+
 
 # Relevant Ethical Principles
 **1.01.** Accept full responsibility for their own work
