@@ -1,0 +1,4 @@
+# Overview
+Our team will develop a web application that will help users easily visualize and understand air-quality data in the city of Grand Rapids in a way that is relevant and meaningful to them. In addition, we will also develop one or more channels of communication to keep users informed about the latest air-quality updates. The data, which is stored in an AWS Dynamo Database, is gathered from sensors placed all throughout the city by Seamless IoT.
+
+It is important to both us and Seamless that this application has a positive effect on every part of our community. Therefore we intend to make the information available to as many users as possible, reaching out to every part of the community. This includes people who might not have access to smartphones, computer, or even to the internet.
