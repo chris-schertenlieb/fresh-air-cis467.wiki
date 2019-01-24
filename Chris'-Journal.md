@@ -15,3 +15,11 @@ Met with capstone corporate sponsor to better understand the requirements / goal
 
 ### 1/17/19 (3.5 hours)
 Met with team to finish prospectus and discuss plans. Also completed the github tutorial. This certifies that I have completed the assigned git reading/exercises.
+
+### 1/22/19 (1 hour)
+Tinkering with AWS DynamoDB and python environments. 
+
+### 1/23/19 (1.5 hours)
+Successfully pulled data from AWS Db into a python script. Also built a simple python flask web app. Ran it locally and imported the first script. Got them to work together! Cha-ching!
+
+###TOTAL: 10 hours
