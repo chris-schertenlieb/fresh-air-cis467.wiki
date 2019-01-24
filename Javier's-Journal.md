@@ -20,4 +20,15 @@ Created a page for the prospectus, then added and formatted the content from the
 Did some research on Air Quality standards, measurements, etc. Sent some of the content to the group through slack.
 
 ### 01/17/2019 (2 hours)
-Met with the group to finish the prospectus. 
+Met with the group to finish the prospectus and to schedule prospectus meeting with professor Engelsma.
+
+### 01/23/2019 (0.4 hours)
+Prospectus consultation meeting with the team and professor Engelsma.
+
+### 01/24/2019 (1.5 hours)
+Met with the team during class hours to start organizing the Feasibility Study. We talked about the implementation of the project, languages, frameworks, APIs, division of labor, and other important topics we needed to discuss in order to start working on the feasibility study.
+
+### 01/24/2019 (1.5 hour)
+Wrote the overview section of the feasibility study. Created feasibility study page on wiki and added it to the custom menu. Divided our intended list of features in two sections, non-trivial requirements, and extra features. This will help the team identify our priorities, as well as optimize the organization and infrastructure of our project.
+ 
+## **Total Hours: 13.4**
