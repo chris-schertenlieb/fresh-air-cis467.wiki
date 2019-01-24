@@ -22,4 +22,4 @@ Tinkering with AWS DynamoDB and python environments.
 ### 1/23/19 (1.5 hours)
 Successfully pulled data from AWS Db into a python script. Also built a simple python flask web app. Ran it locally and imported the first script. Got them to work together! Cha-ching!
 
-###TOTAL: 10 hours
+# TOTAL: 10 hours
