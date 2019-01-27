@@ -32,6 +32,6 @@ Met with the team during class hours to start organizing the Feasibility Study. 
 Wrote the overview section of the feasibility study. Created feasibility study page on wiki and added it to the custom menu. Divided our intended list of features in two sections, non-trivial requirements, and extra features. This will help the team identify our priorities, as well as optimize the organization and infrastructure of our project.
 
 ### 01/27/2019 (5 hours)
-Met remotely with the team to show our progress, raise questions, and discuss several topics. Worked on the feasibility study, after which I proof-read it and posted it to the project wiki. 
+Met remotely with the team to show our progress, raise questions, and discuss several topics. Worked on the feasibility study, after which I proof-read it and posted it to the project wiki. Also started created an account on plot.ly, a Python library we will be using for data visualization.
 
 ## **Total Hours: 18.4**
