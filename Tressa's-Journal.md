@@ -10,4 +10,16 @@ Started my journal. Met with the group to finish the prospectus and discuss the 
 ### 1/17/19
 This certifies that I have completed the assigned git reading / exercises.
 
-# Total: 3 hours
+### 1/24/19 (2 hours)
+Met with the group to split up the parts of the feasibility study and finalize exactly what we wanted to put into it.
+
+### 1/25/19 (0.5 hours)
+Confirmed that we could see the information in the dynamoDB databases after getting some information from Seamless on why we could not view the data.
+
+### 1/26/19 (3 hours)
+Put together a sprint plan and worked out the test plan for the project for the feasibility study.
+
+### 1/27/19 (1 hour)
+Integrated the sprint plan and test plan into the feasibility study. Worked out some of the details of the databases we are using.
+
+# Total: 9.5 hours
