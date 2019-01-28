@@ -18,9 +18,9 @@ We will likely end up using two databases. The primary one is the AWS Dynamo Dat
 The dynamoDB database that Seamless provided has three tables, one of which is currently not being used.
 
 * This table contains most of the air quality data that we will be using for our reports:
-        ** ost_data(dev_id, time, o3, pm10Average, pm1Average, pm25, pm25Average, pm25Count, pm25Max, pm25Min, pmStatus, port, specHumid, specO3Count, specO3max, specO3min, specStatus, specTemp)**
+        **ost_data(dev_id, time, o3, pm10Average, pm1Average, pm25, pm25Average, pm25Count, pm25Max, pm25Min, pmStatus, port, specHumid, specO3Count, specO3max, specO3min, specStatus, specTemp)**
 * This table contains information from a different type of sensor that most likely will not be used in the overall plan.
-          ** simms_data(dev_id, time, co, humidit, no2, no2_o3, o3, pm25, so2, status, temperature, vin)**
+        **simms_data(dev_id, time, co, humidit, no2, no2_o3, o3, pm25, so2, status, temperature, vin)**
 
 The SQL database will likely only have one table to begin with for the email alerts. As we implement text alerts, we may change this table to add the text information, or we will add a new table for them. It will be more clear which option is better once the email alerts have been implemented.
 
@@ -69,11 +69,17 @@ Since we’re trying to make this data as accessible as possible, it makes the m
 
 # Division of labor
 **Chris Schertenlieb - Front End Developer**
+
 Responsible for the setup of the front end application. Responsible for ensuring that all web-based technologies are functional and compatible and that the website displays in a usable manner and promotes a good user experience. 
+
 **Tressa Groelsma - Back End Developer**
+
 Responsible for managing the data that is sent through the sensors. She will make sure that the data can be received, cleaned, and processed, and can be used on the website, as well as make sure that it can be used for the consolidation and visualization.
+
 **Javier Ramirez - Data Consolidation/Visualization**
+
 Responsible for implementing all data visualization code. He will use the mentioned Python library to show the processed data in a readable and user-friendly manner. This will include heat maps, charts, and graphs, with which users will be able to interact.
+
 **Megan Thomas - Full Stack Developer***
 Responsible for implementing several features such as the SMS/Email notifications. She will also work as more of a floater, meaning if someone is having a difficult week or needs any sort of assistance on their section she will work with them. If no one needs any assistance that sprint she will work on some of the supplemental features. 
 
@@ -83,7 +89,7 @@ Throughout the project we will need to slowly integrate things into the website.
 
 # Deliverables and Milestones
 
-*With each sprint after the first, we will have a better idea of what work we will be getting done based on the work in the previous sprints. For instance, in sprint 1 we aim to determine what software we can use to display our information at clinics, but that is not followed up on in the later sprints because it is dependant on what we find out.*
+**With each sprint after the first, we will have a better idea of what work we will be getting done based on the work in the previous sprints. For instance, in sprint 1 we aim to determine what software we can use to display our information at clinics, but that is not followed up on in the later sprints because it is dependant on what we find out.**
 
 ## Sprint 1 
 * Have a barebones website that can display some fake numbers.
