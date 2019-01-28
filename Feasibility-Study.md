@@ -11,6 +11,7 @@ We decided that Django will be the best option for the framework of our web app.
 
 # Code Repository Organization
 We are planning to use GitHub to organize our code repository. The idea for the repository will be to have a master branch with existing, reviewed, functional code. Then an additional branch for each page/feature/bug fix. We will merge these branches via pull requests until all non-trivial features are complete. For the actual project, we plan to follow a Model/View/Controller structure similar to that found in many JavaScript web apps, except using python’s Django. We will have a primary directory for the site and each page view. We will also have additional apps within the project that handle different aspects of the project such as the data visualization, dashboard feed, and email/text notifications. These apps will be imported into the main site and used inside on various web pages. See project structure output below.
+
 ![](https://github.com/chris-schertenlieb/fresh-air-cis467/blob/master/1.PNG)
 
 # Preliminary Database Structure
@@ -29,6 +30,8 @@ The SQL database will likely only have one table to begin with for the email ale
 
 # System Organization
 Users will access our web application through a web browser on either their desktop or mobile device. Each person will then have access to the air quality data through graphical displays on the web app. We will get this data through a series of GET and POST calls from the API that allows communication between the Amazon DynamoDB and our web app. The DynamoDB is populated by various air quality sensors placed around the city of Grand Rapids by the Seamless IoT team. When the sensors achieve network connection then the data collected and stored remotely is pushed directly into the DynamoDB. We will be using hypertext transfer protocols to develop our web app. The web app will be handling the data noise reduction as well as the SMS/Email alerts. 
+
+![](https://github.com/chris-schertenlieb/fresh-air-cis467/blob/master/2.PNG)
 
 # Development 
 We decided the best place to do our python development is in the IDE Pycharm created by JetBrains. Pycharm has features such as autocomplete, code analysis, and debugging tools which will help to optimize the coding process while improving our code quality. We will host and test our web app locally on our personal computers during development. However, once our project is complete we will hand our code off to Seamless IoT so they can host it on whichever platform they best see fit. We will push our code to GitHub consistently to aid our development and assist with our testing. 
@@ -68,7 +71,9 @@ Text notifications can be set up through SMS APIs, such as TextBelt. Although th
 In our effort to reach as many potential users in the community as possible, we believe that making the website available in Spanish will open our doors to many people. This feature would simply consist of a button, located somewhere in the website that is easy enough to spot right away, that would instantly translate the page to Spanish.
 
 # Wireframes
-Since we’re trying to make this data as accessible as possible, it makes the most sense to create a website/web app that is accessible to the public. As such, the format of the site is very horizontal - making it easy to navigate from one topic or feature to the next. This also means that the structure of the site can be easily modified and grouped in the future if the project is developed further. 
+Since we’re trying to make this data as accessible as possible, it makes the most sense to create a website/web app that is accessible to the public. As such, the format of the site is very horizontal - making it easy to navigate from one topic or feature to the next. This also means that the structure of the site can be easily modified and grouped in the future if the project is developed further.
+
+![](https://github.com/chris-schertenlieb/fresh-air-cis467/blob/master/3.PNG)
 
 # Division of labor
 **Chris Schertenlieb - Front End Developer**
