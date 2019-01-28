@@ -18,8 +18,10 @@ We will likely end up using two databases. The primary one is the AWS Dynamo Dat
 The dynamoDB database that Seamless provided has three tables, one of which is currently not being used.
 
 * This table contains most of the air quality data that we will be using for our reports:
+
         **ost_data(dev_id, time, o3, pm10Average, pm1Average, pm25, pm25Average, pm25Count, pm25Max, pm25Min, pmStatus, port, specHumid, specO3Count, specO3max, specO3min, specStatus, specTemp)**
-* This table contains information from a different type of sensor that most likely will not be used in the overall plan.
+* This table contains information from a different type of sensor that most likely will not be used in the overall plan:
+
         **simms_data(dev_id, time, co, humidit, no2, no2_o3, o3, pm25, so2, status, temperature, vin)**
 
 The SQL database will likely only have one table to begin with for the email alerts. As we implement text alerts, we may change this table to add the text information, or we will add a new table for them. It will be more clear which option is better once the email alerts have been implemented.
@@ -80,7 +82,7 @@ Responsible for managing the data that is sent through the sensors. She will mak
 
 Responsible for implementing all data visualization code. He will use the mentioned Python library to show the processed data in a readable and user-friendly manner. This will include heat maps, charts, and graphs, with which users will be able to interact.
 
-**Megan Thomas - Full Stack Developer***
+**Megan Thomas - Full Stack Developer**
 Responsible for implementing several features such as the SMS/Email notifications. She will also work as more of a floater, meaning if someone is having a difficult week or needs any sort of assistance on their section she will work with them. If no one needs any assistance that sprint she will work on some of the supplemental features. 
 
 # Test Plan 
