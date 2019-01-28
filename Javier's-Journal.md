@@ -34,7 +34,7 @@ Wrote the overview section of the feasibility study. Created feasibility study p
 ### 01/26/2019 (0.2 hours)
 Completed all 3 team evaluations.
 
-### 01/27/2019 (6 hours)
-Met remotely with the team to show our progress, raise questions, and discuss several topics. Worked on the feasibility study, after which I proof-read it and posted it to the project wiki. Also started created an account on plot.ly, a Python library we will be using for data visualization.
+### 01/27/2019 (6.5 hours)
+Met remotely with the team to show our progress, raise questions, and discuss several topics. Worked on the feasibility study. Once the whole team confirmed they were finished with it, I proof-read it, formatted it and posted it to the project wiki. Also created an account on plot.ly, a Python library we will be using for data visualization and started reading some documentation.
 
-## **Total Hours: 19.6**
+## **Total Hours: 20.1**
