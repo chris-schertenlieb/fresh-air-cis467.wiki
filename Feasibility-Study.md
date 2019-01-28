@@ -83,6 +83,7 @@ Responsible for managing the data that is sent through the sensors. She will mak
 Responsible for implementing all data visualization code. He will use the mentioned Python library to show the processed data in a readable and user-friendly manner. This will include heat maps, charts, and graphs, with which users will be able to interact.
 
 **Megan Thomas - Full Stack Developer**
+
 Responsible for implementing several features such as the SMS/Email notifications. She will also work as more of a floater, meaning if someone is having a difficult week or needs any sort of assistance on their section she will work with them. If no one needs any assistance that sprint she will work on some of the supplemental features. 
 
 # Test Plan 
