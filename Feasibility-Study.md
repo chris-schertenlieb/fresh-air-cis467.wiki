@@ -11,7 +11,7 @@ We decided that Django will be the best option for the framework of our web app.
 
 # Code Repository Organization
 We are planning to use GitHub to organize our code repository. The idea for the repository will be to have a master branch with existing, reviewed, functional code. Then an additional branch for each page/feature/bug fix. We will merge these branches via pull requests until all non-trivial features are complete. For the actual project, we plan to follow a Model/View/Controller structure similar to that found in many JavaScript web apps, except using python’s Django. We will have a primary directory for the site and each page view. We will also have additional apps within the project that handle different aspects of the project such as the data visualization, dashboard feed, and email/text notifications. These apps will be imported into the main site and used inside on various web pages. See project structure output below.
-![](https://photos.app.goo.gl/8bQVRxa38wL4PABx5)
+![](https://github.com/chris-schertenlieb/fresh-air-cis467/blob/master/1.PNG)
 
 # Preliminary Database Structure
 We will likely end up using two databases. The primary one is the AWS Dynamo Database which will contain all collected air quality data. We will use this database provided by Seamless IoT to pull the air quality statistics into our web app. Additionally, we will also be using a SQL database to store lists of people enrolled in our text/email alerts, and any additional user data we may need to collect as the project evolves. 
