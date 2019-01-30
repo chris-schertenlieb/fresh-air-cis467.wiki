@@ -22,4 +22,14 @@ Tinkering with AWS DynamoDB and python environments.
 ### 1/23/19 (1.5 hours)
 Successfully pulled data from AWS Db into a python script. Also built a simple python flask web app. Ran it locally and imported the first script. Got them to work together! Cha-ching!
 
-# TOTAL: 10 hours
+### 1/26/19 (5 hours)
+Researching Django in preparation for the feasibility study. Filling out my portions of feasibility study. 
+
+### 1/27/19 (1.5 hours)
+Finished working on feasibility study. Met with group online to discuss the report and the project. 
+
+#1/29/19 (1.5 hours)
+More Django research. Began building the website. 
+
+
+# TOTAL: 18 hours
