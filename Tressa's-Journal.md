@@ -22,4 +22,9 @@ Put together a sprint plan and worked out the test plan for the project for the 
 ### 1/27/19 (1 hour)
 Integrated the sprint plan and test plan into the feasibility study. Worked out some of the details of the databases we are using.
 
+### 1/30/19 (4 hours)
+Researched noise and data reduction.
+
+
+
 # Total: 9.5 hours
